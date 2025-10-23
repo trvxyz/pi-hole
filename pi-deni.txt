@@ -1,0 +1,81 @@
+# Title: mijn eigen deny list
+# Google/AdMob
+admob.com
+*.admob.com
+googleads.g.doubleclick.net
+*.googleads.g.doubleclick.net
+gstatic.com
+*.gstatic.com
+
+# Unity Ads (veel iOS games)
+unityads.unity3d.com
+*.unityads.unity3d.com
+publisher.unityads.unity3d.com
+*.publisher.unityads.unity3d.com
+
+# AppLovin
+applovin.com
+*.applovin.com
+*.applvn.com
+
+# Vungle
+vungle.com
+*.vungle.com
+
+# IronSource / Supersonic
+ironsrc.com
+*.ironsrc.com
+supersonic.com
+*.supersonic.com
+
+# AdColony
+adcolony.com
+*.adcolony.com
+
+# Common ad/CDN domains
+s0.2mdn.net
+*.s0.2mdn.net
+2mdn.net
+*.2mdn.net
+adnxs-simple.com
+*.adnxs-simple.com
+adnxs.com
+*.adnxs.com
+crcdn01.adnxs-simple.com
+*.crcdn01.adnxs-simple.com
+doubleclick.net
+*.doubleclick.net
+googleadservices.com
+*.googleadservices.com
+googlesyndication.com
+*.googlesyndication.com
+google-analytics.com
+*.google-analytics.com
+gstatic.com
+*.gstatic.com
+
+# Dutch news sites ads
+nu.nl
+*.nu.nl
+ad.nl
+*.ad.nl
+telegraaf.nl
+*.telegraaf.nl
+rtl.nl
+*.rtl.nl
+nos.nl
+*.nos.nl
+
+# US news / tech site ads
+gizmodo.com
+*.gizmodo.com
+ft.com
+*.ft.com
+cnn.com
+*.cnn.com
+nytimes.com
+*.nytimes.com
+theverge.com
+*.theverge.com
+arstechnica.com
+*.arstechnica.com
